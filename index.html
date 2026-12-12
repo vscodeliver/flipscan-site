@@ -38,6 +38,29 @@
         padding: 18px 20px;
         margin: 16px 0;
       }
+      .screens {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+        margin: 16px 0;
+      }
+      .screens figure {
+        margin: 0;
+        flex: 1 1 180px;
+      }
+      .screens img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 16px;
+        border: 1px solid #26313f;
+      }
+      .screens figcaption {
+        color: #9aa7b4;
+        font-size: 14px;
+        text-align: center;
+        margin-top: 8px;
+      }
       ul {
         padding-left: 20px;
       }
@@ -75,6 +98,31 @@
           устройстве, обычно в течение нескольких минут после
           подтверждения платежа.
         </p>
+      </div>
+
+      <h2>Как работает приложение</h2>
+      <div class="screens">
+        <figure>
+          <img
+            src="screens/screen-1.jpg"
+            alt="Съёмка вещи в приложении ФлипСкан"
+          />
+          <figcaption>Сфотографируйте вещь и бирку</figcaption>
+        </figure>
+        <figure>
+          <img
+            src="screens/screen-2.jpg"
+            alt="Карточка результата: цена, вердикт и калькулятор прибыли"
+          />
+          <figcaption>Цена, вердикт и калькулятор прибыли</figcaption>
+        </figure>
+        <figure>
+          <img
+            src="screens/screen-3.jpg"
+            alt="История сканирований во ФлипСкан"
+          />
+          <figcaption>История сканов и прибыль</figcaption>
+        </figure>
       </div>
 
       <h2>Реквизиты</h2>
